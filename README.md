@@ -2,7 +2,7 @@
 
 ## 📘 Overview
 
-This project simulates a **GPU driver validation workflow**, similar to what an Intel GPU Software Validation Intern would perform.  
+This project simulates a **GPU driver validation workflow**.  
 The goal is to analyze GPU driver updates, identify regressions, and report performance and stability issues.
 
 The workflow includes:  
